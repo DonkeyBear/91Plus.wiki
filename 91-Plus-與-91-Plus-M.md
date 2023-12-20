@@ -1,3 +1,9 @@
+建議至 GreasyFork 安裝，或於 Release 區下載後自行安裝：
+
+- GreasyFork：https://greasyfork.org/scripts/481925
+- GitHub Release：https://github.com/DonkeyBear/91Plus/releases/latest
+
+
 ## 懶人包
 
 我知道你可能會嫌麻煩，但是就更新吧，這對你我都好。
